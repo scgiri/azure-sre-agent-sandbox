@@ -22,8 +22,8 @@ param deployActionGroup = false
 
 // AKS Configuration - cost-optimized for demo
 param kubernetesVersion = '1.32'
-param systemNodeVmSize = 'Standard_D2s_v5'
-param userNodeVmSize = 'Standard_D2s_v5'
+param systemNodeVmSize = 'Standard_D2s_v6'
+param userNodeVmSize = 'Standard_D2s_v6'
 param systemNodeCount = 2
 param userNodeCount = 3
 
